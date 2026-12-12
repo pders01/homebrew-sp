@@ -5,21 +5,21 @@
 class Sp < Formula
   desc "A daily scratchpad for quick notes and todos"
   homepage "https://github.com/pders01/sp"
-  version "0.24.0"
+  version "0.25.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pders01/sp/releases/download/v0.24.0/sp_Darwin_x86_64.tar.gz"
-      sha256 "f1ba7c99cae79d3f0f657f05915547fb0af545809d291df6db386474288a645e"
+      url "https://github.com/pders01/sp/releases/download/v0.25.0/sp_Darwin_x86_64.tar.gz"
+      sha256 "958e7c632807d1d3a9bc61d210823b5a63d03a868837e5eb2b04c4ec44e2add2"
 
       def install
         bin.install "sp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pders01/sp/releases/download/v0.24.0/sp_Darwin_arm64.tar.gz"
-      sha256 "c213f1ca43f8cef556be98bc753c156044422009386fff2f94349033725d6d5b"
+      url "https://github.com/pders01/sp/releases/download/v0.25.0/sp_Darwin_arm64.tar.gz"
+      sha256 "0432f5f70d3a1a4b1b260347dec7292f284ee29b26a8355656f23c32290884a1"
 
       def install
         bin.install "sp"
@@ -29,15 +29,15 @@ class Sp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pders01/sp/releases/download/v0.24.0/sp_Linux_x86_64.tar.gz"
-      sha256 "4e027feb7d113a353998e8dc21badd6ec5f7dde0e6cf5bd193087df852dcf9cf"
+      url "https://github.com/pders01/sp/releases/download/v0.25.0/sp_Linux_x86_64.tar.gz"
+      sha256 "0f5ac12c8aa4055bdcac1d1f8832cdffc332a6f118fcd232623e3255cfb9ff20"
       def install
         bin.install "sp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pders01/sp/releases/download/v0.24.0/sp_Linux_arm64.tar.gz"
-      sha256 "c3b0ca4129a654bdcc006c5cd38d13771397ff778719c0338053263d5d562c6a"
+      url "https://github.com/pders01/sp/releases/download/v0.25.0/sp_Linux_arm64.tar.gz"
+      sha256 "06f7b06f7e2f77d4d9ad7852c4fe239da2fcb274bfef3a41cda0ed187bd71252"
       def install
         bin.install "sp"
       end
